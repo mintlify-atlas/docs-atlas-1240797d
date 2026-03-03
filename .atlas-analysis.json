@@ -1,0 +1,76 @@
+{
+  "projectType": "general",
+  "projectName": "nvim-luffy",
+  "projectDescription": "A modern Neovim configuration with LSP support, fuzzy finding, and a curated plugin ecosystem",
+  "theme": "palm",
+  "primaryColor": "#2D8B57",
+  "lightColor": "#48C774",
+  "darkColor": "#1F5F3E",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "installation",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Configuration",
+        "pages": [
+          "configuration/options",
+          "configuration/keymaps",
+          "configuration/autocommands"
+        ]
+      },
+      {
+        "group": "Plugins",
+        "pages": [
+          "plugins/overview",
+          "plugins/telescope",
+          "plugins/nvim-tree",
+          "plugins/completion",
+          "plugins/colorschemes",
+          "plugins/git",
+          "plugins/navigation"
+        ]
+      },
+      {
+        "group": "LSP & Development",
+        "pages": [
+          "lsp/overview",
+          "lsp/mason",
+          "lsp/formatting"
+        ]
+      },
+      {
+        "group": "Customization",
+        "pages": [
+          "customization/themes",
+          "customization/extending",
+          "customization/troubleshooting"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Lazy.nvim plugin management",
+    "LSP integration with Mason",
+    "Telescope fuzzy finder",
+    "Nvim-tree file explorer",
+    "Auto-completion with nvim-cmp",
+    "Git integration (Neogit, Diffview)",
+    "Multiple colorscheme support",
+    "Smart navigation with Harpoon and Flash"
+  ],
+  "publicApiSurface": [
+    "require('leyland.core')",
+    "require('leyland.lazy')",
+    "require('leyland.lsp')",
+    "require('leyland.core.options')",
+    "require('leyland.core.keymaps')",
+    "require('leyland.core.autocommands')",
+    "require('leyland.plugins')"
+  ]
+}
